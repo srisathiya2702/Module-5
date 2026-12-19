@@ -12,8 +12,11 @@ To write a Python program that creates a **Student** class with a **default cons
 
 ## 🧾 Program
 
-Add code here
+<img width="597" height="302" alt="Screenshot 2026-12-19 220306" src="https://github.com/user-attachments/assets/5268c565-9e39-4381-a2be-e93b57fc824a" />
 
 ## Output
 
+<img width="430" height="145" alt="Screenshot 2026-12-19 220322" src="https://github.com/user-attachments/assets/53926319-1e66-4f11-a87c-855428639f86" />
+
 ## Result
+Thus, the Python program to create a Student class using a default constructor and display a welcome message with the student's name was executed successfully.
